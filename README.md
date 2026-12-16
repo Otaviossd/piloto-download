@@ -1,8 +1,8 @@
-# PILOTO — download
+# ProFood — download
 
-Instalador do **PILOTO Central** para Windows 10/11 (64 bits). Versão de teste 0.2.1.
+Instalador da **ProFood Central** para Windows 10/11 (64 bits). Versão 1.0.0.
 
-Download: [PILOTO-Central-Setup.exe](PILOTO-Central-Setup.exe)
+Download: [ProFood-Central-Setup.exe](ProFood-Central-Setup.exe)
 
 ## Verificar o arquivo (recomendado)
 
@@ -10,11 +10,11 @@ O instalador ainda não tem assinatura digital de editor, por isso o Windows pod
 Para ter certeza de que o arquivo é o original, confira o código SHA-256 no PowerShell:
 
 ```
-Get-FileHash .\PILOTO-Central-Setup.exe -Algorithm SHA256
+Get-FileHash .\ProFood-Central-Setup.exe -Algorithm SHA256
 ```
 
 O resultado deve ser exatamente:
 
 ```
-27509d79319dd448876d42d5888c4207e2ae67bee65a46087921130b8d041daa
+b1b538577f8754f7b89b00500a7125bd06c0dad5484e280a9ee662e5912d5ee5
 ```
